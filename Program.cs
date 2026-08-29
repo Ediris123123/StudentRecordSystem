@@ -1,5 +1,9 @@
-﻿using StudentRecordSystem.Models;
+﻿using StudentRecordSystem.Data;
+using StudentRecordSystem.Models;
 using StudentRecordSystem.Services;
+
+Database database = new Database();
+database.CreateDatabase();
 
 Student student = new Student
 {
@@ -12,6 +16,7 @@ Student student = new Student
 StudentService service = new StudentService();
 
 Console.WriteLine("CSP3341 Student Record System");
+Console.WriteLine("Database created successfully.");
 Console.WriteLine();
 
 service.DisplayStudent(student);
